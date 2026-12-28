@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1182 732" width="1182" height="732" role="img" aria-label="Illustration: a drone flying over a pasture and detecting BLE beacons worn by cattle">
+<defs><linearGradient id="g" x2="1" y2="1"><stop stop-color="#12261f"/><stop offset="1" stop-color="#0d1a24"/></linearGradient><clipPath id="c"><rect width="1182" height="732"/></clipPath></defs>
+<g clip-path="url(#c)"><rect width="1182" height="732" fill="url(#g)"/>
+<g fill="none" stroke="#4ade80" stroke-opacity=".12" stroke-width="2"><ellipse cx="230" cy="560" rx="75" ry="48" transform="rotate(-20 230 560)"/><ellipse cx="230" cy="560" rx="150" ry="96" transform="rotate(-20 230 560)"/><ellipse cx="230" cy="560" rx="225" ry="144" transform="rotate(-20 230 560)"/><ellipse cx="230" cy="560" rx="300" ry="192" transform="rotate(-20 230 560)"/><ellipse cx="230" cy="560" rx="375" ry="240" transform="rotate(-20 230 560)"/><ellipse cx="230" cy="560" rx="450" ry="288" transform="rotate(-20 230 560)"/><ellipse cx="960" cy="250" rx="85" ry="52" transform="rotate(25 960 250)"/><ellipse cx="960" cy="250" rx="170" ry="104" transform="rotate(25 960 250)"/><ellipse cx="960" cy="250" rx="255" ry="156" transform="rotate(25 960 250)"/><ellipse cx="960" cy="250" rx="340" ry="208" transform="rotate(25 960 250)"/><ellipse cx="960" cy="250" rx="425" ry="260" transform="rotate(25 960 250)"/><ellipse cx="960" cy="250" rx="510" ry="312" transform="rotate(25 960 250)"/></g>
+<path d="M90 690V230H345V690H600V420" fill="none" stroke="#38bdf8" stroke-opacity=".7" stroke-width="4" stroke-dasharray="14 12" stroke-linejoin="round"/>
+<path d="M600 420V230H790V690H1092V230" fill="none" stroke="#38bdf8" stroke-opacity=".22" stroke-width="4" stroke-dasharray="14 12" stroke-linejoin="round"/>
+<g stroke="#4ade80" stroke-opacity=".5" stroke-width="2.5" stroke-dasharray="3 8" stroke-linecap="round"><path d="M600 420L250 350"/><path d="M600 420L890 310"/><path d="M600 420L415 600"/><path d="M600 420L960 580"/></g>
+<g transform="translate(250 350)">
+<circle r="92" fill="#4ade80" fill-opacity=".07" stroke="#4ade80" stroke-opacity=".35" stroke-width="2" stroke-dasharray="6 7"/>
+<circle r="63" fill="#4ade80" fill-opacity=".09" stroke="#4ade80" stroke-opacity=".6" stroke-width="2"/>
+<circle r="36" fill="#0f1f1a" stroke="#4ade80" stroke-width="3"/>
+<path d="M-12-15q-9-2-8-11M12-15q9-2 8-11" fill="none" stroke="#e5e7eb" stroke-width="4" stroke-linecap="round"/>
+<ellipse cx="-19" cy="-8" rx="8" ry="4.5" fill="#d1d5db" transform="rotate(15 -19 -8)"/><ellipse cx="19" cy="-8" rx="8" ry="4.5" fill="#d1d5db" transform="rotate(-15 19 -8)"/>
+<path d="M-13-14Q0-20 13-14L10 12H-10Z" fill="#f3f4f6"/><ellipse cy="13" rx="13" ry="9" fill="#f0a9a0"/>
+<circle cx="-6" cy="-4" r="2.4" fill="#111"/><circle cx="6" cy="-4" r="2.4" fill="#111"/><circle cx="-5" cy="13" r="2" fill="#7f3d38"/><circle cx="5" cy="13" r="2" fill="#7f3d38"/></g><g transform="translate(890 310)">
+<circle r="82" fill="#4ade80" fill-opacity=".07" stroke="#4ade80" stroke-opacity=".35" stroke-width="2" stroke-dasharray="6 7"/>
+<circle r="56" fill="#4ade80" fill-opacity=".09" stroke="#4ade80" stroke-opacity=".6" stroke-width="2"/>
+<circle r="36" fill="#0f1f1a" stroke="#4ade80" stroke-width="3"/>
+<path d="M-12-15q-9-2-8-11M12-15q9-2 8-11" fill="none" stroke="#e5e7eb" stroke-width="4" stroke-linecap="round"/>
+<ellipse cx="-19" cy="-8" rx="8" ry="4.5" fill="#d1d5db" transform="rotate(15 -19 -8)"/><ellipse cx="19" cy="-8" rx="8" ry="4.5" fill="#d1d5db" transform="rotate(-15 19 -8)"/>
+<path d="M-13-14Q0-20 13-14L10 12H-10Z" fill="#f3f4f6"/><ellipse cy="13" rx="13" ry="9" fill="#f0a9a0"/>
+<circle cx="-6" cy="-4" r="2.4" fill="#111"/><circle cx="6" cy="-4" r="2.4" fill="#111"/><circle cx="-5" cy="13" r="2" fill="#7f3d38"/><circle cx="5" cy="13" r="2" fill="#7f3d38"/></g><g transform="translate(415 600)">
+<circle r="78" fill="#4ade80" fill-opacity=".07" stroke="#4ade80" stroke-opacity=".35" stroke-width="2" stroke-dasharray="6 7"/>
+<circle r="53" fill="#4ade80" fill-opacity=".09" stroke="#4ade80" stroke-opacity=".6" stroke-width="2"/>
+<circle r="36" fill="#0f1f1a" stroke="#4ade80" stroke-width="3"/>
+<path d="M-12-15q-9-2-8-11M12-15q9-2 8-11" fill="none" stroke="#e5e7eb" stroke-width="4" stroke-linecap="round"/>
+<ellipse cx="-19" cy="-8" rx="8" ry="4.5" fill="#d1d5db" transform="rotate(15 -19 -8)"/><ellipse cx="19" cy="-8" rx="8" ry="4.5" fill="#d1d5db" transform="rotate(-15 19 -8)"/>
+<path d="M-13-14Q0-20 13-14L10 12H-10Z" fill="#f3f4f6"/><ellipse cy="13" rx="13" ry="9" fill="#f0a9a0"/>
+<circle cx="-6" cy="-4" r="2.4" fill="#111"/><circle cx="6" cy="-4" r="2.4" fill="#111"/><circle cx="-5" cy="13" r="2" fill="#7f3d38"/><circle cx="5" cy="13" r="2" fill="#7f3d38"/></g><g transform="translate(960 580)">
+<circle r="98" fill="#4ade80" fill-opacity=".07" stroke="#4ade80" stroke-opacity=".35" stroke-width="2" stroke-dasharray="6 7"/>
+<circle r="67" fill="#4ade80" fill-opacity=".09" stroke="#4ade80" stroke-opacity=".6" stroke-width="2"/>
+<circle r="36" fill="#0f1f1a" stroke="#4ade80" stroke-width="3"/>
+<path d="M-12-15q-9-2-8-11M12-15q9-2 8-11" fill="none" stroke="#e5e7eb" stroke-width="4" stroke-linecap="round"/>
+<ellipse cx="-19" cy="-8" rx="8" ry="4.5" fill="#d1d5db" transform="rotate(15 -19 -8)"/><ellipse cx="19" cy="-8" rx="8" ry="4.5" fill="#d1d5db" transform="rotate(-15 19 -8)"/>
+<path d="M-13-14Q0-20 13-14L10 12H-10Z" fill="#f3f4f6"/><ellipse cy="13" rx="13" ry="9" fill="#f0a9a0"/>
+<circle cx="-6" cy="-4" r="2.4" fill="#111"/><circle cx="6" cy="-4" r="2.4" fill="#111"/><circle cx="-5" cy="13" r="2" fill="#7f3d38"/><circle cx="5" cy="13" r="2" fill="#7f3d38"/></g>
+<g transform="translate(600 420)"><circle r="128" fill="#38bdf8" fill-opacity=".07"/><path d="M0 0L-62 -54" stroke="#cbd5e1" stroke-width="10" stroke-linecap="round"/><circle cx="-62" cy="-54" r="35" fill="#38bdf8" fill-opacity=".16" stroke="#7dd3fc" stroke-width="3"/><circle cx="-62" cy="-54" r="7" fill="#e2e8f0"/><path d="M0 0L62 -54" stroke="#cbd5e1" stroke-width="10" stroke-linecap="round"/><circle cx="62" cy="-54" r="35" fill="#38bdf8" fill-opacity=".16" stroke="#7dd3fc" stroke-width="3"/><circle cx="62" cy="-54" r="7" fill="#e2e8f0"/><path d="M0 0L-62 54" stroke="#cbd5e1" stroke-width="10" stroke-linecap="round"/><circle cx="-62" cy="54" r="35" fill="#38bdf8" fill-opacity=".16" stroke="#7dd3fc" stroke-width="3"/><circle cx="-62" cy="54" r="7" fill="#e2e8f0"/><path d="M0 0L62 54" stroke="#cbd5e1" stroke-width="10" stroke-linecap="round"/><circle cx="62" cy="54" r="35" fill="#38bdf8" fill-opacity=".16" stroke="#7dd3fc" stroke-width="3"/><circle cx="62" cy="54" r="7" fill="#e2e8f0"/><rect x="-27" y="-38" width="54" height="76" rx="16" fill="#e2e8f0"/><rect x="-15" y="-26" width="30" height="24" rx="5" fill="#0f172a"/><circle cy="19" r="8" fill="#38bdf8"/></g>
+<g font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" text-anchor="middle"><text x="591" y="92" font-size="56" font-weight="700" fill="#f1f5f9">Drone Livestock Tracker</text><text x="591" y="142" font-size="28" fill="#94a3b8">BLE beacons + GPS on a Raspberry Pi</text></g></g></svg>
