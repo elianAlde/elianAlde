@@ -10,9 +10,9 @@ I am an MSc student in **Cloud and High Performance Computing** with 3 years of 
 
 <h2 align="center">Featured projects</h2>
 
-<table>
+<table align="left">
   <tr>
-    <td width="50%" valign="top">
+    <td width="400" height="560" valign="top">
       <img src="assets/drone-livestock-tracker.svg" width="100%" alt="Illustration of a drone detecting BLE beacons worn by cattle">
       <h3>Drone Livestock Tracker</h3>
       <p><em>Bachelor's thesis, in progress</em></p>
@@ -20,14 +20,23 @@ I am an MSc student in **Cloud and High Performance Computing** with 3 years of 
       <p><code>Python</code> <code>Bluetooth Low Energy</code> <code>Raspberry Pi</code> <code>GPS</code></p>
       <p>The repository will be public together with the first field results.</p>
     </td>
-    <td width="50%" valign="top">
+  </tr>
+</table>
+
+<table align="left">
+  <tr>
+    <td width="400" height="560" valign="top">
       <a href="https://github.com/elianAlde/proxyx"><img src="https://raw.githubusercontent.com/elianAlde/proxyx/main/assets/proxyx-screenshot.png" width="100%" alt="Proxyx main window with the card preview"></a>
       <h3><a href="https://github.com/elianAlde/proxyx">Proxyx</a></h3>
-      <p>Desktop application that arranges trading card proxies into print-ready sheets and exports them to PDF in seconds.</p>
+      <p><em>Personal project, open source</em></p>
+      <p>Desktop application that arranges trading card proxies into print-ready sheets and exports them to PDF in seconds. Cards come from the Scryfall API or from your own images, and print at real card size, with paper, grid, spacing and resolution all adjustable.</p>
       <p><code>Python</code> <code>CustomTkinter</code> <code>PDF generation</code></p>
+      <p>Runs from source on macOS, Linux and Windows, released under the MIT license.</p>
     </td>
   </tr>
 </table>
+
+<br clear="both">
 
 ## Professional experience
 
