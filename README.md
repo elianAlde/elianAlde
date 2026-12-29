@@ -12,7 +12,7 @@ I am an MSc student in **Cloud and High Performance Computing** with 3 years of 
 
 <table align="left">
   <tr>
-    <td width="400" height="560" valign="top">
+    <td width="410" height="560" valign="top">
       <img src="assets/drone-livestock-tracker.svg" width="100%" alt="Illustration of a drone detecting BLE beacons worn by cattle">
       <h3>Drone Livestock Tracker</h3>
       <p><em>Bachelor's thesis, in progress</em></p>
@@ -23,9 +23,9 @@ I am an MSc student in **Cloud and High Performance Computing** with 3 years of 
   </tr>
 </table>
 
-<table align="left">
+<table align="right">
   <tr>
-    <td width="400" height="560" valign="top">
+    <td width="410" height="560" valign="top">
       <a href="https://github.com/elianAlde/proxyx"><img src="https://raw.githubusercontent.com/elianAlde/proxyx/main/assets/proxyx-screenshot.png" width="100%" alt="Proxyx main window with the card preview"></a>
       <h3><a href="https://github.com/elianAlde/proxyx">Proxyx</a></h3>
       <p><em>Personal project, open source</em></p>
